@@ -8,23 +8,23 @@ format:
 
 Date|Topics & Data|Readings|Assignments
 --|---|---|---|---
-1: 25 & 27 Aug.|[What Is Data?](slides/whatisdata.html) & Data Ethics|[ADSA Case Study](https://ethos.alliance4datascience.ai/case-studies/estimating-population-with-cell-phone-records/)|
-2: 1 & 3 Sept.|[Jupyter](guides/jupyterhub.md), <a href="resources/00_python_pandas.ipynb" download>Python, and Data Wrangling (W0)</a>|Downey Ch. [1](https://allendowney.github.io/ElementsOfDataScience/01_variables.html) & [7](https://allendowney.github.io/ElementsOfDataScience/07_dataframes.html)|
-3: 8 & 10 Sept.|Exploratory Data Analysis w/ Movies Data (<a href="resources/01_movies1.ipynb" download>W1.1</a>): Summary Statistics & Data Types|Bruce Ch. 1 (pdf); Downey Ch. [2](https://allendowney.github.io/ElementsOfDataScience/02_times.html)|**[Documentation Assignment](assignments/documentation.md) Due 10 Sept.**
-4: 15 & 17 Sept.|Exploratory Data Analysis w/ Movies Data (<a href="resources/01_movies2.ipynb" download>W1.2</a>): Visualization|Wilke Ch. [5](https://clauswilke.com/dataviz/directory-of-visualizations.html)|
-5: 22 & 24 Sept.|Distributions & Hypothesis Testing w/ Baseball Data (<a href="resources/02_baseball1.ipynb" download>W2.1</a>)|Bruce Ch. 3 (pdf); (Optional: Downey Ch. [8](https://allendowney.github.io/ElementsOfDataScience/08_distributions.html))|
-6: 29 Sept. & 1 Oct.|Correlation w/ Baseball Data (<a href="resources/02_baseball2.ipynb" download>W2.2</a>)|Downey Ch. [9](https://allendowney.github.io/ElementsOfDataScience/09_relationships.html)|
-7: 6 & 8 Oct.|Review & Exam||**Test 1** 8 Oct.
-8: 13 & 15 Oct.|Regression w/ Business Data (<a href="resources/03_airbnb1.ipynb" download>W3.1</a>)|Bruce Ch. 4 (pdf)|
-9: 22 Oct.|Open Lab: Explanatory vs. Predictive Modeling||**[Descriptive Analysis Project](assignments/descriptive.md) Due 22 Oct.**|
-10: 27 & 29 Oct.|More Regression w/ Business Data (<a href="resources/03_airbnb2.ipynb" download>W3.2</a>)|Bruce Ch. 6 (pdf)|
-11: 3 & 5 Nov.|Classification w/ Health Data (<a href="resources/05_health1.ipynb" download>W4.1</a>)|Bruce Ch. 5 (pdf)|
-12: 10 & 12 Nov.|More Classification w/ Health Data (<a href="resources/05_health2.ipynb" download>W4.2</a>)||
-13: 17 & 19 Nov.|Review & Exam||**Slide Draft** 17 Nov.; **Test 2** 19 Nov.
-14: 24 Nov.|Clustering w/ Literature Data (<a href="resources/06_lit1.ipynb" download>W5.1</a>)|Bruce Ch. 7 (pdf)|
-15: 1 & 3 Dec.|Dimension Reduction w/ Literature Data (<a href="resources/06_lit2.ipynb" download>W5.2</a>)||**[Video Presentations](assignments/presentation.md) Due 3 Dec.**
-8 Dec. **2pm–3:50pm**|CIS Open House on Scholars Day!|
-Final Exam Time|Discuss Videos/Projects||**[Final Project](assignments/final-report.md) Due Mon. 14 Dec. at 9am**
+1: 12 & 14 Jan.|[What Is Data?](slides/whatisdata.html); Intro to Jupyter & Pandas|Downey Ch. [7](https://allendowney.github.io/ElementsOfDataScience/07_dataframes.html)|
+2: 19 & 21 Jan.|Exploratory Data Analysis: Summary Statistics & Data Types|Bruce Ch. 1 (pdf); Downey Ch. [2](https://allendowney.github.io/ElementsOfDataScience/02_times.html)|
+3: 26 & 28 Jan.|Exploratory Data Analysis: Visualization|Wilke Ch. [5](https://clauswilke.com/dataviz/directory-of-visualizations.html)|*Movies Workshop Due 31 Jan.*
+4: 2 & 4 Feb.|Distributions|Downey Ch. [8](https://allendowney.github.io/ElementsOfDataScience/08_distributions.html)|**[Project: Stage 1](assignments/documentation.md) Due 4 Feb.**
+5: 9 & 11 Feb.|Correlation|Downey Ch. [9](https://allendowney.github.io/ElementsOfDataScience/09_relationships.html)|*Baseball Workshop Due 14 Feb.*
+6: 16 & 18 Feb.|Bootstrapping & Permutation Tests|Bruce Ch. 3 (pdf)|
+7: 23 & 25 Feb.|Clustering|Bruce Ch. 7 (pdf)|*Literature Workshop Due 28 Feb.*
+8: 2 & 4 Mar.|Review & Exam||**Test 1** 4 Mar.
+9: 9 & 11 Mar.|SPRING BREAK||
+10: 16 & 18 Mar.|Linear Regression|Bruce Ch. 4 (pdf)|**[Project: Stage 2](assignments/descriptive.md) Due 18 Mar.**|
+11: 23 & 25 Mar.|More Regression: K-Nearest Neighbors & Random Forest|Bruce Ch. 6 (pdf)|*Business Workshop Due 28 Mar.*
+12: 30 Mar. & 1 Apr.|Classification: Logistic Regression|Bruce Ch. 5 (pdf)|
+13: 6 & 8 Apr.|More Classification: KNN, Random Forest, Naive Bayes||*Health Workshop Due 11 Apr.*
+14: 13 & 15 Apr.|Review & Exam||**Slide Draft** 17 Nov.; **Test 2** 15 Apr.
+15: 20 & 22 Apr.|Presentations & Project Discussion||
+27 Apr. **2pm–2:50pm**|CIS Open House on Scholars Day!|
+Final Exam Time|Discuss Videos/Projects||**[Project: Stage 3](assignments/final-report.md) Due Mon. 14 Dec. at 9am**
 
 : {.striped .hover}
 
